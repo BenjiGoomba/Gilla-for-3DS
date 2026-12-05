@@ -1,0 +1,24 @@
+BasicInfo:
+  Title                   : "GILLA 3DS"
+  ProductCode             : "CTR-P-GLLA"
+  Logo                    : Homebrew
+
+TitleInfo:
+  UniqueId                : 0xF9123
+  Category                : Application
+
+RomRedirection:
+  Enabled                 : false
+
+Card:
+  MediaType               : Cart
+  MediaSize               : 128MB
+
+SystemControlInfo:
+  SaveDataSize            : 64KB
+  RemasterVersion         : 0
+  StackSize               : 0x4000
+  DependencyList:
+    - gsp: 0x0004013000001c02
+    - hid: 0x0004013000001d02
+    - ndsp: 0x0004013000001e02
